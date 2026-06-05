@@ -1,0 +1,58 @@
+{
+  "name": "time-ago-ts",
+  "version": "1.0.1",
+  "description": "Zero-dependency TypeScript date utility library with 50+ tree-shakeable helpers: toTimeAgo, isBusinessDay, daysRemaining, formatting, fiscal year, Julian day, and more. Inspired by date_formatter_codespark on pub.dev.",
+  "keywords": [
+    "date",
+    "datetime",
+    "date-utils",
+    "time-ago",
+    "relative-time",
+    "business-days",
+    "date-formatting",
+    "countdown",
+    "fiscal-year",
+    "julian-day",
+    "typescript",
+    "zero-dependency",
+    "tree-shakeable",
+    "date-helpers",
+    "javascript-date"
+  ],
+  "main": "./dist/index.js",
+  "module": "./dist/index.mjs",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.mjs",
+      "require": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "sideEffects": false,
+  "engines": {
+    "node": ">=14"
+  },
+  "browser": "./dist/index.mjs",
+  "scripts": {
+    "build": "tsup src/index.ts --format cjs,esm --dts",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:coverage": "vitest run --coverage",
+    "lint": "eslint src --ext .ts"
+  },
+  "devDependencies": {
+    "@vitest/coverage-v8": "^4.1.8",
+    "tsup": "^8.0.0",
+    "typescript": "^5.0.0",
+    "vitest": "^4.1.8"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/YOUR_USERNAME/time-ago-ts"
+  },
+  "homepage": "https://github.com/YOUR_USERNAME/time-ago-ts#readme"
+}
