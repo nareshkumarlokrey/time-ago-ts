@@ -1,6 +1,6 @@
 {
   "name": "time-ago-ts",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Zero-dependency TypeScript date utility library with 50+ tree-shakeable helpers: toTimeAgo, isBusinessDay, daysRemaining, formatting, fiscal year, Julian day, and more. Inspired by date_formatter_codespark on pub.dev.",
   "keywords": [
     "date",
@@ -52,7 +52,7 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/YOUR_USERNAME/time-ago-ts"
+    "url": "https://github.com/nareshkumarlokrey/time-ago-ts"
   },
-  "homepage": "https://github.com/YOUR_USERNAME/time-ago-ts#readme"
+  "homepage": "https://github.com/nareshkumarlokrey/time-ago-ts#readme"
 }
