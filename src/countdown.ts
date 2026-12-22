@@ -1,8 +1,10 @@
+import { daysUntil } from "./date-math";
+
 export function daysRemaining(date: Date): string {
   const now = new Date();
   const start = new Date(now.getFullYear(), now.getMonth(), now.getDate());
   const end = new Date(date.getFullYear(), date.getMonth(), date.getDate());
-  const diff = Math.floor((end.getTime() - start.getTime()) / 86400000);
+  const diff = daysUntil(start, end);
   if (diff < 0) return "Expired";
   if (diff === 0) return "Today";
   if (diff === 1) return "1 day left";
