@@ -36,12 +36,13 @@ export function copyWith(
 }
 
 export function daysUntil(a: Date, b: Date): number {
-  const diff = Math.floor((b.getTime() - a.getTime()) / 86400000);
-  return diff;
+  // Compare local wall times across changes in UTC offset.
+  const offsetChange = (b.getTimezoneOffset() - a.getTimezoneOffset()) * 60000;
+  return Math.floor((b.getTime() - a.getTime() - offsetChange) / 86400000);
 }
 
 export function daysSince(a: Date, b: Date): number {
-  return Math.floor((a.getTime() - b.getTime()) / 86400000);
+  return daysUntil(b, a);
 }
 
 export function monthsBetween(a: Date, b: Date): number {

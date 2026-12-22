@@ -39,3 +39,11 @@ describe("date-math", () => {
     expect(nthWeekdayOfMonth(d, 5, 1) instanceof Date).toBe(true);
   });
 });
+
+it("counts local days across both daylight saving changes", () => {
+  const march = new Date(2024, 2, 1);
+  const april = new Date(2024, 3, 1);
+  expect(daysUntil(march, april)).toBe(31);
+  expect(daysSince(april, march)).toBe(31);
+  expect(daysSince(new Date(2024, 9, 1), new Date(2024, 10, 15))).toBe(-45);
+});
